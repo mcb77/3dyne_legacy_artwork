@@ -1,0 +1,108 @@
+obj "resources" "testguyX"
+{
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.head"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/head.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/head.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.torso"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/torso.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/torso.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.hip"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/hip.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/hip.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.left_upper_arm"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/left_upper_arm.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/left_upper_arm.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.left_lower_arm"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/left_lower_arm.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/left_lower_arm.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.left_hand"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/left_hand.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/left_hand.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.right_upper_arm"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/right_upper_arm.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/right_upper_arm.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.right_lower_arm"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/right_lower_arm.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/right_lower_arm.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.right_hand"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/right_hand.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/right_hand.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.left_upper_leg"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/left_upper_leg.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/left_upper_leg.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.left_lower_leg"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/left_lower_leg.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/left_lower_leg.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.left_foot"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/left_foot.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/left_foot.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.right_upper_leg"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/right_upper_leg.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/right_upper_leg.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.right_lower_leg"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/right_lower_leg.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/right_lower_leg.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.testguyX.right_foot"
+		"string" "path_vsc" "models/testguyX.d/submodel.d/right_foot.obj"
+		"string" "path_tc" "models/testguyX.d/submodel.d/right_foot.tc"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.testguyX.skin"
+		"string" "path" "models/testguyX.d/submodel.d/skin.tga"
+	}
+
+	obj "resource" "moves"
+	{
+		"string" "name" "moves.testguyX"
+		"string" "path_cls" "models/testguyX.d/_moves.hobj"
+		"string" "path_bin" "models/testguyX.d/_moves.bin"
+		"string" "path_cs_cls" "models/testguyX.d/coordsys.hobj"
+		"string" "path_sm_cls" "models/testguyX.d/submodel.hobj"
+	}
+}

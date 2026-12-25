@@ -768,4 +768,22 @@ obj "moves" "moves0"
 		"int" "step_num" "64"
 		"int" "ofs" "195072"
 	}
+	obj "move" "attack_arm.right_shoulder"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "196608"
+	}
+	obj "move" "attack_arm.right_elbow"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "198144"
+	}
+	obj "move" "attack_arm.right_wrist"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "199680"
+	}
 }

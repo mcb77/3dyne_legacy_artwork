@@ -1,0 +1,24 @@
+obj "resources" "shotgun1"
+{
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.shotgun1.main"
+		"string" "path_vsc" "models/shotgun1.d/submodel.d/vsc.obj"
+		"string" "path_tc" "models/shotgun1.d/submodel.d/test.tc"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.shotgun1.skin"
+		"string" "path" "models/shotgun1.d/submodel.d/skin.tga"
+	}
+
+	obj "resource" "moves"
+	{
+		"string" "name" "moves.shotgun1"
+		"string" "path_cls" "models/shotgun1.d/_moves.hobj"
+		"string" "path_bin" "models/shotgun1.d/_moves.bin"
+		"string" "path_cs_cls" "models/shotgun1.d/coordsys.hobj"
+		"string" "path_sm_cls" "models/shotgun1.d/submodel.hobj"
+	}
+}

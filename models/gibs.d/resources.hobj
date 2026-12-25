@@ -1,0 +1,33 @@
+obj "resources" "gibs"
+{
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.gibs.gib_meat"
+		"string" "path_vsc" "models/gibs.d/submodel.d/gib_meat.obj"
+		"string" "path_tc" "models/gibs.d/submodel.d/gib_meat.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.gibs.gib_bone"
+		"string" "path_vsc" "models/gibs.d/submodel.d/gib_bone.obj"
+		"string" "path_tc" "models/gibs.d/submodel.d/gib_bone.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.gibs.gib_ribcage"
+		"string" "path_vsc" "models/gibs.d/submodel.d/gib_ribcage.obj"
+		"string" "path_tc" "models/gibs.d/submodel.d/gib_ribcage.tc"
+	}
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.gibs.gib_skull"
+		"string" "path_vsc" "models/gibs.d/submodel.d/gib_skull.obj"
+		"string" "path_tc" "models/gibs.d/submodel.d/gib_skull.tc"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.gibs.skin"
+		"string" "path" "models/gibs.d/submodel.d/skin.tga"
+	}
+}

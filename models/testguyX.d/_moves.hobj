@@ -1,153 +1,579 @@
 obj "moves" "moves0"
 {
-	obj "move" "run1_lower_part.root"
+	obj "move" "base_frame.root"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "0"
 	}
-	obj "move" "run1_lower_part.left_knee_joint"
+	obj "move" "base_frame.lumber"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "1536"
 	}
-	obj "move" "run1_lower_part.left_hip_joint"
+	obj "move" "base_frame.neck"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "3072"
 	}
-	obj "move" "run1_lower_part.right_hip_joint"
+	obj "move" "base_frame.head"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "4608"
 	}
-	obj "move" "run1_lower_part.right_knee_joint"
+	obj "move" "base_frame.left_shoulder"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "6144"
 	}
-	obj "move" "run1_upper_part.right_elbow"
+	obj "move" "base_frame.left_elbow"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "7680"
 	}
-	obj "move" "run1_upper_part.right_shoulder"
+	obj "move" "base_frame.left_wrist"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "9216"
 	}
-	obj "move" "run1_upper_part.left_elbow"
+	obj "move" "base_frame.right_shoulder"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "10752"
 	}
-	obj "move" "run1_upper_part.left_shoulder"
+	obj "move" "base_frame.right_elbow"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "12288"
 	}
-	obj "move" "base_frame.root"
+	obj "move" "base_frame.right_wrist"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "13824"
 	}
-	obj "move" "base_frame.right_elbow"
+	obj "move" "base_frame.left_hip_joint"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "15360"
 	}
-	obj "move" "base_frame.right_shoulder"
+	obj "move" "base_frame.left_knee_joint"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "16896"
 	}
-	obj "move" "base_frame.left_elbow"
+	obj "move" "base_frame.left_ankle_joint"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "18432"
 	}
-	obj "move" "base_frame.left_shoulder"
+	obj "move" "base_frame.right_hip_joint"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "19968"
 	}
-	obj "move" "base_frame.left_knee_joint"
+	obj "move" "base_frame.right_knee_joint"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "21504"
 	}
-	obj "move" "base_frame.left_hip_joint"
+	obj "move" "base_frame.right_ankle_joint"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "23040"
 	}
-	obj "move" "base_frame.lumber"
+	obj "move" "idle.root"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "24576"
 	}
-	obj "move" "base_frame.right_hip_joint"
+	obj "move" "idle.lumber"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "26112"
 	}
-	obj "move" "base_frame.right_knee_joint"
+	obj "move" "idle.neck"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "27648"
 	}
-	obj "move" "base_frame.right_ankle_joint"
+	obj "move" "idle.head"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "29184"
 	}
-	obj "move" "base_frame.neck"
+	obj "move" "idle.left_shoulder"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "30720"
 	}
-	obj "move" "base_frame.left_wrist"
+	obj "move" "idle.left_elbow"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "32256"
 	}
-	obj "move" "base_frame.right_wrist"
+	obj "move" "idle.left_wrist"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "33792"
 	}
-	obj "move" "base_frame.head"
+	obj "move" "idle.right_shoulder"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "35328"
 	}
-	obj "move" "base_frame.left_ankle_joint"
+	obj "move" "idle.right_elbow"
 	{
 		"int" "param_num" "6"
 		"int" "step_num" "64"
 		"int" "ofs" "36864"
+	}
+	obj "move" "idle.right_wrist"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "38400"
+	}
+	obj "move" "idle.left_hip_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "39936"
+	}
+	obj "move" "idle.left_knee_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "41472"
+	}
+	obj "move" "idle.left_ankle_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "43008"
+	}
+	obj "move" "idle.right_hip_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "44544"
+	}
+	obj "move" "idle.right_knee_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "46080"
+	}
+	obj "move" "idle.right_ankle_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "47616"
+	}
+	obj "move" "run1.root"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "49152"
+	}
+	obj "move" "run1.lumber"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "50688"
+	}
+	obj "move" "run1.neck"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "52224"
+	}
+	obj "move" "run1.head"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "53760"
+	}
+	obj "move" "run1.left_shoulder"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "55296"
+	}
+	obj "move" "run1.left_elbow"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "56832"
+	}
+	obj "move" "run1.left_wrist"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "58368"
+	}
+	obj "move" "run1.right_shoulder"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "59904"
+	}
+	obj "move" "run1.right_elbow"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "61440"
+	}
+	obj "move" "run1.right_wrist"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "62976"
+	}
+	obj "move" "run1.left_hip_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "64512"
+	}
+	obj "move" "run1.left_knee_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "66048"
+	}
+	obj "move" "run1.left_ankle_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "67584"
+	}
+	obj "move" "run1.right_hip_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "69120"
+	}
+	obj "move" "run1.right_knee_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "70656"
+	}
+	obj "move" "run1.right_ankle_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "72192"
+	}
+	obj "move" "jump.root"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "73728"
+	}
+	obj "move" "jump.lumber"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "75264"
+	}
+	obj "move" "jump.neck"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "76800"
+	}
+	obj "move" "jump.head"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "78336"
+	}
+	obj "move" "jump.left_shoulder"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "79872"
+	}
+	obj "move" "jump.left_elbow"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "81408"
+	}
+	obj "move" "jump.left_wrist"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "82944"
+	}
+	obj "move" "jump.right_shoulder"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "84480"
+	}
+	obj "move" "jump.right_elbow"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "86016"
+	}
+	obj "move" "jump.right_wrist"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "87552"
+	}
+	obj "move" "jump.left_hip_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "89088"
+	}
+	obj "move" "jump.left_knee_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "90624"
+	}
+	obj "move" "jump.left_ankle_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "92160"
+	}
+	obj "move" "jump.right_hip_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "93696"
+	}
+	obj "move" "jump.right_knee_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "95232"
+	}
+	obj "move" "jump.right_ankle_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "96768"
+	}
+	obj "move" "death.root"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "98304"
+	}
+	obj "move" "death.lumber"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "99840"
+	}
+	obj "move" "death.neck"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "101376"
+	}
+	obj "move" "death.head"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "102912"
+	}
+	obj "move" "death.left_shoulder"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "104448"
+	}
+	obj "move" "death.left_elbow"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "105984"
+	}
+	obj "move" "death.left_wrist"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "107520"
+	}
+	obj "move" "death.right_shoulder"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "109056"
+	}
+	obj "move" "death.right_elbow"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "110592"
+	}
+	obj "move" "death.right_wrist"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "112128"
+	}
+	obj "move" "death.left_hip_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "113664"
+	}
+	obj "move" "death.left_knee_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "115200"
+	}
+	obj "move" "death.left_ankle_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "116736"
+	}
+	obj "move" "death.right_hip_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "118272"
+	}
+	obj "move" "death.right_knee_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "119808"
+	}
+	obj "move" "death.right_ankle_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "121344"
+	}
+	obj "move" "dead.root"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "122880"
+	}
+	obj "move" "dead.lumber"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "124416"
+	}
+	obj "move" "dead.neck"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "125952"
+	}
+	obj "move" "dead.head"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "127488"
+	}
+	obj "move" "dead.left_shoulder"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "129024"
+	}
+	obj "move" "dead.left_elbow"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "130560"
+	}
+	obj "move" "dead.left_wrist"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "132096"
+	}
+	obj "move" "dead.right_shoulder"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "133632"
+	}
+	obj "move" "dead.right_elbow"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "135168"
+	}
+	obj "move" "dead.right_wrist"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "136704"
+	}
+	obj "move" "dead.left_hip_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "138240"
+	}
+	obj "move" "dead.left_knee_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "139776"
+	}
+	obj "move" "dead.left_ankle_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "141312"
+	}
+	obj "move" "dead.right_hip_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "142848"
+	}
+	obj "move" "dead.right_knee_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "144384"
+	}
+	obj "move" "dead.right_ankle_joint"
+	{
+		"int" "param_num" "6"
+		"int" "step_num" "64"
+		"int" "ofs" "145920"
 	}
 }

@@ -80,7 +80,7 @@ obj "menu" "menu1"
 		obj shcom_pic 1
                 {
                         string pic menu.tex.test02
-                        string command "menupage none\let gc_map world/test4.d\let fake_level world/test4.d/fake\worldspring\stopsound\set snd_musname 2"
+                        string command "menupage none\let gc_map dm6\startsingle"
                         int posx 200
                         int posy 288
                         int height 32

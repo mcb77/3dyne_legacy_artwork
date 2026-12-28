@@ -1,0 +1,24 @@
+obj "resources" "megahealth1"
+{
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.megahealth1.main"
+		"string" "path_vsc" "models/megahealth1.d/submodel.d/vsc.obj"
+		"string" "path_tc" "models/megahealth1.d/submodel.d/test.tc"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.megahealth1.skin"
+		"string" "path" "models/megahealth1.d/submodel.d/skin.tga"
+	}
+
+	obj "resource" "moves"
+	{
+		"string" "name" "moves.megahealth1"
+		"string" "path_cls" "models/megahealth1.d/_moves.hobj"
+		"string" "path_bin" "models/megahealth1.d/_moves.bin"
+		"string" "path_cs_cls" "models/megahealth1.d/coordsys.hobj"
+		"string" "path_sm_cls" "models/megahealth1.d/submodel.hobj"
+	}
+}

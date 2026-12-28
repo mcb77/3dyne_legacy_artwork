@@ -1,0 +1,24 @@
+obj "resources" "shells1"
+{
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.shells1.main"
+		"string" "path_vsc" "models/shells1.d/submodel.d/vsc.obj"
+		"string" "path_tc" "models/shells1.d/submodel.d/test.tc"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.shells1.skin"
+		"string" "path" "models/shells1.d/submodel.d/skin.tga"
+	}
+
+	obj "resource" "moves"
+	{
+		"string" "name" "moves.shells1"
+		"string" "path_cls" "models/shells1.d/_moves.hobj"
+		"string" "path_bin" "models/shells1.d/_moves.bin"
+		"string" "path_cs_cls" "models/shells1.d/coordsys.hobj"
+		"string" "path_sm_cls" "models/shells1.d/submodel.hobj"
+	}
+}

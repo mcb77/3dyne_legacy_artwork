@@ -1,0 +1,24 @@
+obj "resources" "quad1"
+{
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.quad1.main"
+		"string" "path_vsc" "models/quad1.d/submodel.d/vsc.obj"
+		"string" "path_tc" "models/quad1.d/submodel.d/test.tc"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.quad1.skin"
+		"string" "path" "models/quad1.d/submodel.d/skin.tga"
+	}
+
+	obj "resource" "moves"
+	{
+		"string" "name" "moves.quad1"
+		"string" "path_cls" "models/quad1.d/_moves.hobj"
+		"string" "path_bin" "models/quad1.d/_moves.bin"
+		"string" "path_cs_cls" "models/quad1.d/coordsys.hobj"
+		"string" "path_sm_cls" "models/quad1.d/submodel.hobj"
+	}
+}

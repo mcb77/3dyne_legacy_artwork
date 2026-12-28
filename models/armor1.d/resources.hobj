@@ -1,0 +1,24 @@
+obj "resources" "armor1"
+{
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.armor1.main"
+		"string" "path_vsc" "models/armor1.d/submodel.d/vsc.obj"
+		"string" "path_tc" "models/armor1.d/submodel.d/test.tc"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.armor1.skin"
+		"string" "path" "models/armor1.d/submodel.d/skin.tga"
+	}
+
+	obj "resource" "moves"
+	{
+		"string" "name" "moves.armor1"
+		"string" "path_cls" "models/armor1.d/_moves.hobj"
+		"string" "path_bin" "models/armor1.d/_moves.bin"
+		"string" "path_cs_cls" "models/armor1.d/coordsys.hobj"
+		"string" "path_sm_cls" "models/armor1.d/submodel.hobj"
+	}
+}

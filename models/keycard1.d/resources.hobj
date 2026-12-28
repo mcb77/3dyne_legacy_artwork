@@ -1,0 +1,36 @@
+obj "resources" "keycard1"
+{
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.keycard1.main"
+		"string" "path_vsc" "models/keycard1.d/submodel.d/vsc.obj"
+		"string" "path_tc" "models/keycard1.d/submodel.d/test.tc"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.keycard1.red"
+		"string" "path" "models/keycard1.d/submodel.d/skin_red.tga"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.keycard1.blue"
+		"string" "path" "models/keycard1.d/submodel.d/skin_blue.tga"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.keycard1.yellow"
+		"string" "path" "models/keycard1.d/submodel.d/skin_yellow.tga"
+	}
+
+	obj "resource" "moves"
+	{
+		"string" "name" "moves.keycard1"
+		"string" "path_cls" "models/keycard1.d/_moves.hobj"
+		"string" "path_bin" "models/keycard1.d/_moves.bin"
+		"string" "path_cs_cls" "models/keycard1.d/coordsys.hobj"
+		"string" "path_sm_cls" "models/keycard1.d/submodel.hobj"
+	}
+}

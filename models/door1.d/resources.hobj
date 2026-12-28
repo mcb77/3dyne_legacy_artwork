@@ -1,0 +1,42 @@
+obj "resources" "door1"
+{
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.door1.main"
+		"string" "path_vsc" "models/door1.d/submodel.d/vsc.obj"
+		"string" "path_tc" "models/door1.d/submodel.d/test.tc"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.door1.metal"
+		"string" "path" "models/door1.d/submodel.d/skin_metal.tga"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.door1.red"
+		"string" "path" "models/door1.d/submodel.d/skin_red.tga"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.door1.blue"
+		"string" "path" "models/door1.d/submodel.d/skin_blue.tga"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.door1.yellow"
+		"string" "path" "models/door1.d/submodel.d/skin_yellow.tga"
+	}
+
+	obj "resource" "moves"
+	{
+		"string" "name" "moves.door1"
+		"string" "path_cls" "models/door1.d/_moves.hobj"
+		"string" "path_bin" "models/door1.d/_moves.bin"
+		"string" "path_cs_cls" "models/door1.d/coordsys.hobj"
+		"string" "path_sm_cls" "models/door1.d/submodel.hobj"
+	}
+}

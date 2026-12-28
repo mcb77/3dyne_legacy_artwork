@@ -1,0 +1,24 @@
+obj "resources" "imp1"
+{
+	obj "resource" "submd"
+	{
+		"string" "name" "submd.imp1.main"
+		"string" "path_vsc" "models/imp1.d/submodel.d/vsc.obj"
+		"string" "path_tc" "models/imp1.d/submodel.d/test.tc"
+	}
+
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.imp1.skin"
+		"string" "path" "models/imp1.d/submodel.d/skin.tga"
+	}
+
+	obj "resource" "moves"
+	{
+		"string" "name" "moves.imp1"
+		"string" "path_cls" "models/imp1.d/_moves.hobj"
+		"string" "path_bin" "models/imp1.d/_moves.bin"
+		"string" "path_cs_cls" "models/imp1.d/coordsys.hobj"
+		"string" "path_sm_cls" "models/imp1.d/submodel.hobj"
+	}
+}

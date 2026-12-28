@@ -1,0 +1,15 @@
+obj "submodels" "submodels1"
+{
+	obj "submodel" "none"
+	{
+		"float" "yaw" "0.000000"
+		"float" "longitude" "0.000000"
+		"float" "latitude" "0.000000"
+		"vec3d" "scale" "1.050000 1.050000 1.050000"
+		"vec3d" "origin" "0.000000 0.000000 0.000000"
+		"string" "res_submd" "submd.imp1.main"
+		"string" "res_gltex" "gltex.imp1.skin"
+		"string" "coordsys_name" "root"
+		"string" "name" "imp1"
+	}
+}

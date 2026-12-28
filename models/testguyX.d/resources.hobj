@@ -96,6 +96,21 @@ obj "resources" "testguyX"
 		"string" "name" "gltex.testguyX.skin"
 		"string" "path" "models/testguyX.d/submodel.d/skin.tga"
 	}
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.testguyX.trooper"
+		"string" "path" "models/testguyX.d/submodel.d/skin_trooper.tga"
+	}
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.testguyX.berserker"
+		"string" "path" "models/testguyX.d/submodel.d/skin_berserker.tga"
+	}
+	obj "resource" "gltex"
+	{
+		"string" "name" "gltex.testguyX.heavy"
+		"string" "path" "models/testguyX.d/submodel.d/skin_heavy.tga"
+	}
 
 	obj "resource" "moves"
 	{

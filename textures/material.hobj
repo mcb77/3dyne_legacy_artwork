@@ -8,6 +8,10 @@ obj "materials" "matrtials0"
 		"FLOAT" "patch_value" "10.0"
 		"VEC3D" "self_color" "1.0 1.0 1.0"
 		"VEC3D" "emit_color" "0.0 0.3 1.0"
+		"STRING" "hazard" "water"
+		"FLOAT" "damage" "0.0"
+		"INT" "damage_interval" "0"
+		"FLOAT" "drag" "0.78"
 	}
 	obj "material" "green_slime1"
 	{
@@ -17,6 +21,10 @@ obj "materials" "matrtials0"
 		"VEC3D" "self_color" "1.0 1.0 1.0"
 		"VEC3D" "emit_color" "0.0 1.0 0.0"
                 "FLOAT" "no_light" "1"	
+		"STRING" "hazard" "slime"
+		"FLOAT" "damage" "8.0"
+		"INT" "damage_interval" "650"
+		"FLOAT" "drag" "0.68"
 	}
 	obj "material" "lava1"
 	{
@@ -25,6 +33,10 @@ obj "materials" "matrtials0"
 		"FLOAT" "patch_value" "10.0"
 		"VEC3D" "self_color" "1.0 1.0 1.0"
 		"VEC3D" "emit_color" "1.0 0.3 0.0"
+		"STRING" "hazard" "lava"
+		"FLOAT" "damage" "18.0"
+		"INT" "damage_interval" "450"
+		"FLOAT" "drag" "0.55"
 	}
 	obj "material" "weak_stone"
 	{

@@ -59,7 +59,7 @@ obj "menu" "menu1"
 	{
 		string onescape "menupage main"
 		int active 0
-		int entrynum 8
+		int entrynum 9
 		obj shcom_pic 255
 		{
 			string pic menu.tex.main_title
@@ -88,50 +88,58 @@ obj "menu" "menu1"
 
 		obj shcom_text 2
 		{
-			string text "crater outpost (1998 dream)"
-			string command "menupage none\let gc_map crater_outpost\startsingle"
+			string text "shambhala ridge (roerich)"
+			string command "menupage none\let gc_map shambhala_ridge\startsingle"
 			int posx 200
 			int posy 264
 		}
 
 		obj shcom_text 3
 		{
-			string text "outpost 01: phobos perimeter"
-			string command "menupage none\let gc_map outpost_01\startsingle"
+			string text "crater outpost (1998 dream)"
+			string command "menupage none\let gc_map crater_outpost\startsingle"
 			int posx 200
 			int posy 246
 		}
 
 		obj shcom_text 4
 		{
-			string text "e1m1: the iron foundry"
-			string command "menupage none\let gc_map e1m1_foundry\startsingle"
+			string text "outpost 01: phobos perimeter"
+			string command "menupage none\let gc_map outpost_01\startsingle"
 			int posx 200
 			int posy 228
 		}
 
 		obj shcom_text 5
 		{
-			string text "demo arena"
-			string command "menupage none\let gc_map demo_arena\startsingle"
+			string text "e1m1: the iron foundry"
+			string command "menupage none\let gc_map e1m1_foundry\startsingle"
 			int posx 200
 			int posy 210
 		}
 
-		obj lineedit 6
+		obj shcom_text 6
+		{
+			string text "demo arena"
+			string command "menupage none\let gc_map demo_arena\startsingle"
+			int posx 200
+			int posy 192
+		}
+
+		obj lineedit 7
 		{
 			string text "direct level:"
 			string varname "gc_map"
 			int posx 200
-			int posy 186
+			int posy 168
 		}
 
-		obj shcom_text 7
+		obj shcom_text 8
 		{
 			string text "start direct level"
 			string command "startsingle"
 			int posx 200
-			int posy 170
+			int posy 152
 		}
 	}
 	obj menupage multi

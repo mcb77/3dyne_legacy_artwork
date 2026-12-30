@@ -581,4 +581,165 @@ obj "resources" "resources1"
         }
 # end roerich_end
 
+# neutral pale canvas/granite micro-grain texture for Roerich-painted vertex-colored 3D sky_mesh
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.tempera_rock"
+                "string" "path" "textures/sky/tempera_rock.tga"
+                "string" "param" "$gltex_min_hint"
+        }
+
+# roerich_shambhala (Roerich Song of Shambhala tempera twilight)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_shambhala.bk"
+                "string" "path" "sky/roerich_shambhala/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_shambhala.dn"
+                "string" "path" "sky/roerich_shambhala/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_shambhala.ft"
+                "string" "path" "sky/roerich_shambhala/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_shambhala.lt"
+                "string" "path" "sky/roerich_shambhala/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_shambhala.rt"
+                "string" "path" "sky/roerich_shambhala/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_shambhala.up"
+                "string" "path" "sky/roerich_shambhala/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end roerich_shambhala
+
+# roerich_storm (Himalayan thunderhead & electric cyan snow spires)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_storm.bk"
+                "string" "path" "sky/roerich_storm/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_storm.dn"
+                "string" "path" "sky/roerich_storm/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_storm.ft"
+                "string" "path" "sky/roerich_storm/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_storm.lt"
+                "string" "path" "sky/roerich_storm/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_storm.rt"
+                "string" "path" "sky/roerich_storm/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_storm.up"
+                "string" "path" "sky/roerich_storm/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end roerich_storm
+
+# bryce_eclipse (solar eclipse corona & ringed planet over obsidian monoliths)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce_eclipse.bk"
+                "string" "path" "sky/bryce_eclipse/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce_eclipse.dn"
+                "string" "path" "sky/bryce_eclipse/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce_eclipse.ft"
+                "string" "path" "sky/bryce_eclipse/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce_eclipse.lt"
+                "string" "path" "sky/bryce_eclipse/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce_eclipse.rt"
+                "string" "path" "sky/bryce_eclipse/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce_eclipse.up"
+                "string" "path" "sky/bryce_eclipse/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end bryce_eclipse
+
 }

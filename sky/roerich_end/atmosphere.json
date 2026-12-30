@@ -1,0 +1,33 @@
+{
+  "preset": "roerich_end",
+  "sky": "roerich_end",
+  "sky_light_dir": [
+    0.2,
+    -0.14,
+    0.9698
+  ],
+  "sky_light_color": [
+    0.5525,
+    0.22,
+    0.25
+  ],
+  "ambient": [
+    0.24,
+    0.0481,
+    0.0873
+  ],
+  "mist": 1,
+  "mist_dist": 4400.0,
+  "mist_color": [
+    0.52,
+    0.042,
+    0.095
+  ],
+  "mist_height": 600.0,
+  "horizon_color": [
+    0.76,
+    0.055,
+    0.14
+  ],
+  "horizon_dist": 14000.0
+}

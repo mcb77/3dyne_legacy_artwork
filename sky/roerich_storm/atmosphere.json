@@ -1,0 +1,33 @@
+{
+  "preset": "roerich_storm",
+  "sky": "roerich_storm",
+  "sky_light_dir": [
+    -0.5416,
+    -0.2808,
+    0.7923
+  ],
+  "sky_light_color": [
+    0.58,
+    0.78,
+    0.86
+  ],
+  "ambient": [
+    0.07,
+    0.108,
+    0.145
+  ],
+  "mist": 1,
+  "mist_dist": 4200.0,
+  "mist_color": [
+    0.058,
+    0.125,
+    0.195
+  ],
+  "mist_height": 620.0,
+  "horizon_color": [
+    0.115,
+    0.245,
+    0.345
+  ],
+  "horizon_dist": 14000.0
+}

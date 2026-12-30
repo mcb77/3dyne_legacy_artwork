@@ -1,0 +1,33 @@
+{
+  "preset": "bryce_eclipse",
+  "sky": "bryce_eclipse",
+  "sky_light_dir": [
+    0.4015,
+    -0.4015,
+    0.8231
+  ],
+  "sky_light_color": [
+    0.82,
+    0.48,
+    0.34
+  ],
+  "ambient": [
+    0.075,
+    0.055,
+    0.105
+  ],
+  "mist": 1,
+  "mist_dist": 4400.0,
+  "mist_color": [
+    0.068,
+    0.045,
+    0.125
+  ],
+  "mist_height": 580.0,
+  "horizon_color": [
+    0.135,
+    0.085,
+    0.215
+  ],
+  "horizon_dist": 14000.0
+}

@@ -1,0 +1,33 @@
+{
+  "preset": "roerich_shambhala",
+  "sky": "roerich_shambhala",
+  "sky_light_dir": [
+    0.5215,
+    -0.2608,
+    0.8124
+  ],
+  "sky_light_color": [
+    0.88,
+    0.64,
+    0.46
+  ],
+  "ambient": [
+    0.105,
+    0.112,
+    0.185
+  ],
+  "mist": 1,
+  "mist_dist": 4600.0,
+  "mist_color": [
+    0.115,
+    0.135,
+    0.31
+  ],
+  "mist_height": 640.0,
+  "horizon_color": [
+    0.24,
+    0.255,
+    0.495
+  ],
+  "horizon_dist": 14000.0
+}

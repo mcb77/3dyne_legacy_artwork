@@ -326,4 +326,259 @@ obj "resources" "resources1"
         }
 # end roerich_dawn
 
+# bryce4_dark (Roerich-Bryce 2026 crisp-haze smooth night monoliths)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_dark.bk"
+                "string" "path" "sky/bryce4_dark/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_dark.dn"
+                "string" "path" "sky/bryce4_dark/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_dark.ft"
+                "string" "path" "sky/bryce4_dark/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_dark.lt"
+                "string" "path" "sky/bryce4_dark/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_dark.rt"
+                "string" "path" "sky/bryce4_dark/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_dark.up"
+                "string" "path" "sky/bryce4_dark/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end bryce4_dark
+
+# bryce4_bright (Roerich-Bryce 2026 overcast snow-mottled monoliths)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_bright.bk"
+                "string" "path" "sky/bryce4_bright/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_bright.dn"
+                "string" "path" "sky/bryce4_bright/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_bright.ft"
+                "string" "path" "sky/bryce4_bright/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_bright.lt"
+                "string" "path" "sky/bryce4_bright/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_bright.rt"
+                "string" "path" "sky/bryce4_bright/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.bryce4_bright.up"
+                "string" "path" "sky/bryce4_bright/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end bryce4_bright
+
+# roerich_monolith (smooth sky4-scale domes in Roerich lapis/amethyst twilight)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_monolith.bk"
+                "string" "path" "sky/roerich_monolith/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_monolith.dn"
+                "string" "path" "sky/roerich_monolith/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_monolith.ft"
+                "string" "path" "sky/roerich_monolith/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_monolith.lt"
+                "string" "path" "sky/roerich_monolith/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_monolith.rt"
+                "string" "path" "sky/roerich_monolith/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_monolith.up"
+                "string" "path" "sky/roerich_monolith/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end roerich_monolith
+
+# roerich_tibet (classic Nicholas Roerich Tibet cerulean & burnt-ochre massifs)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_tibet.bk"
+                "string" "path" "sky/roerich_tibet/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_tibet.dn"
+                "string" "path" "sky/roerich_tibet/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_tibet.ft"
+                "string" "path" "sky/roerich_tibet/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_tibet.lt"
+                "string" "path" "sky/roerich_tibet/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_tibet.rt"
+                "string" "path" "sky/roerich_tibet/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_tibet.up"
+                "string" "path" "sky/roerich_tibet/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end roerich_tibet
+
+# roerich_end (surreal crimson obelisk desert homage to sky_end1)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_end.bk"
+                "string" "path" "sky/roerich_end/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_end.dn"
+                "string" "path" "sky/roerich_end/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_end.ft"
+                "string" "path" "sky/roerich_end/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_end.lt"
+                "string" "path" "sky/roerich_end/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_end.rt"
+                "string" "path" "sky/roerich_end/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_end.up"
+                "string" "path" "sky/roerich_end/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end roerich_end
+
 }

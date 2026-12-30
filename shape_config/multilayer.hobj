@@ -683,6 +683,97 @@ obj "multilayers" "multilayers0"
                 }
         }
 
+	obj "multilayer" "env/lavaa"
+	{
+		obj "layer" "1"
+		{
+			"string" "sfactor" "GL_ONE"
+			"string" "dfactor" "GL_ZERO"
+			"string" "gltex_res" "gltex.env.lavaa"
+			obj "job" "ModulateColor"
+			{
+				"int" "stylenum" "1"
+				"vec3d" "color1" "0.84 0.66 0.52"
+				"vec3d" "color2" "1.0 0.98 0.92"
+				"string" "style1" "HIJKLMNNOPPONMLKJIHGFGGHIJKLMNNOPPONMLKJI"
+			}
+			obj "job" "ShiftTexCoord"
+			{
+				"string" "u_style" "sin"
+				"string" "v_style" "none"
+				"float" "u_timediv" "4500.0"
+				"float" "v_timediv" "7500.0"
+				"float" "u_scale" "12.0"
+				"float" "v_scale" "-256.0"
+			}
+		}
+	}
+
+	obj "multilayer" "stone/rock1_1"
+	{
+		obj "layer" "1"
+		{
+			"string" "sfactor" "GL_ONE"
+			"string" "dfactor" "GL_ZERO"
+			"string" "gltex_res" "gltex.stone.rock1_1"
+		}
+		obj "layer" "2"
+		{
+			"vec2d" "scale" "0.26 0.26"
+			"string" "sfactor" "GL_SRC_ALPHA"
+			"string" "dfactor" "GL_ONE_MINUS_SRC_ALPHA"
+			"string" "gltex_res" "gltex.fx.detail1"
+			obj "job" "DetailMap"
+			{
+				"float" "max_alpha" "0.24"
+				"float" "fade_dist" "320.0"
+			}
+		}
+	}
+
+	obj "multilayer" "stone/rock2_1"
+	{
+		obj "layer" "1"
+		{
+			"string" "sfactor" "GL_ONE"
+			"string" "dfactor" "GL_ZERO"
+			"string" "gltex_res" "gltex.stone.rock2_1"
+		}
+		obj "layer" "2"
+		{
+			"vec2d" "scale" "0.26 0.26"
+			"string" "sfactor" "GL_SRC_ALPHA"
+			"string" "dfactor" "GL_ONE_MINUS_SRC_ALPHA"
+			"string" "gltex_res" "gltex.fx.detail1"
+			obj "job" "DetailMap"
+			{
+				"float" "max_alpha" "0.24"
+				"float" "fade_dist" "320.0"
+			}
+		}
+	}
+
+	obj "multilayer" "stone/rock6_1"
+	{
+		obj "layer" "1"
+		{
+			"string" "sfactor" "GL_ONE"
+			"string" "dfactor" "GL_ZERO"
+			"string" "gltex_res" "gltex.stone.rock6_1"
+		}
+		obj "layer" "2"
+		{
+			"vec2d" "scale" "0.26 0.26"
+			"string" "sfactor" "GL_SRC_ALPHA"
+			"string" "dfactor" "GL_ONE_MINUS_SRC_ALPHA"
+			"string" "gltex_res" "gltex.fx.detail1"
+			obj "job" "DetailMap"
+			{
+				"float" "max_alpha" "0.22"
+				"float" "fade_dist" "300.0"
+			}
+		}
+	}
 
 }
 

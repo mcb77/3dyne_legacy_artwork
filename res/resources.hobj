@@ -224,4 +224,106 @@ obj "resources" "resources1"
         }
 # end sky4_dark
 
+# roerich_phobos (Roerich-inspired Bryce 2026 nocturnal Himalayan mountainscape)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_phobos.bk"
+                "string" "path" "sky/roerich_phobos/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_phobos.dn"
+                "string" "path" "sky/roerich_phobos/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_phobos.ft"
+                "string" "path" "sky/roerich_phobos/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_phobos.lt"
+                "string" "path" "sky/roerich_phobos/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_phobos.rt"
+                "string" "path" "sky/roerich_phobos/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_phobos.up"
+                "string" "path" "sky/roerich_phobos/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end roerich_phobos
+
+# roerich_dawn (Kangchenjunga crimson-gold & turquoise dawn)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_dawn.bk"
+                "string" "path" "sky/roerich_dawn/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_dawn.dn"
+                "string" "path" "sky/roerich_dawn/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_dawn.ft"
+                "string" "path" "sky/roerich_dawn/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_dawn.lt"
+                "string" "path" "sky/roerich_dawn/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_dawn.rt"
+                "string" "path" "sky/roerich_dawn/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.roerich_dawn.up"
+                "string" "path" "sky/roerich_dawn/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end roerich_dawn
+
 }

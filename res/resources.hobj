@@ -122,4 +122,106 @@ obj "resources" "resources1"
         }
 # end hollow2
 
+# sky4_bright (cold overcast Phobos mountains)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_bright.bk"
+                "string" "path" "sky/sky4_bright/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_bright.dn"
+                "string" "path" "sky/sky4_bright/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_bright.ft"
+                "string" "path" "sky/sky4_bright/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_bright.lt"
+                "string" "path" "sky/sky4_bright/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_bright.rt"
+                "string" "path" "sky/sky4_bright/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_bright.up"
+                "string" "path" "sky/sky4_bright/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end sky4_bright
+
+# sky4_dark (cold night mountains)
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_dark.bk"
+                "string" "path" "sky/sky4_dark/bk.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_dark.dn"
+                "string" "path" "sky/sky4_dark/dn.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_dark.ft"
+                "string" "path" "sky/sky4_dark/ft.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_dark.lt"
+                "string" "path" "sky/sky4_dark/lt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_dark.rt"
+                "string" "path" "sky/sky4_dark/rt.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+        obj "resource" "gltex"
+        {
+                "string" "name" "gltex.sky.sky4_dark.up"
+                "string" "path" "sky/sky4_dark/up.tga"
+                "string" "param" "wrap_s_clamp"
+                "string" "param" "wrap_t_clamp"
+                "string" "param" "min_linear"
+        }
+# end sky4_dark
+
 }

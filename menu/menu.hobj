@@ -59,7 +59,7 @@ obj "menu" "menu1"
 	{
 		string onescape "menupage main"
 		int active 0
-		int entrynum 6
+		int entrynum 7
 		obj shcom_pic 255
 		{
 			string pic menu.tex.main_title
@@ -88,34 +88,42 @@ obj "menu" "menu1"
 
 		obj shcom_text 2
 		{
-			string text "e1m1: the iron foundry"
-			string command "menupage none\let gc_map e1m1_foundry\startsingle"
+			string text "outpost 01: phobos perimeter"
+			string command "menupage none\let gc_map outpost_01\startsingle"
 			int posx 200
-			int posy 256
+			int posy 260
 		}
 
 		obj shcom_text 3
 		{
+			string text "e1m1: the iron foundry"
+			string command "menupage none\let gc_map e1m1_foundry\startsingle"
+			int posx 200
+			int posy 242
+		}
+
+		obj shcom_text 4
+		{
 			string text "demo arena"
 			string command "menupage none\let gc_map demo_arena\startsingle"
 			int posx 200
-			int posy 236
+			int posy 224
 		}
 
-		obj lineedit 4
+		obj lineedit 5
 		{
 			string text "direct level:"
 			string varname "gc_map"
 			int posx 200
-			int posy 208
+			int posy 198
 		}
 
-		obj shcom_text 5
+		obj shcom_text 6
 		{
 			string text "start direct level"
 			string command "startsingle"
 			int posx 200
-			int posy 192
+			int posy 182
 		}
 	}
 	obj menupage multi
